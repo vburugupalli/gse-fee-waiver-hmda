@@ -193,7 +193,7 @@ Approval effects are small, at most about one percentage point on a base of abou
 **Requirements.** Python 3.10 or later (I used 3.13), `wget`, about 15 GB of free disk space, 16 GB of memory and an internet connection.
 
 ```bash
-git clone <repository-url> && cd <repository-folder>
+git clone https://github.com/vburugupalli/gse-fee-waiver-hmda.git && cd gse-fee-waiver-hmda
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt          # or requirements-lock.txt for the exact versions I used
 bash run_all.sh
