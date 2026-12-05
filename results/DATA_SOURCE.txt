@@ -1,0 +1,8 @@
+HMDA Snapshot LAR, applications in the study population per year:
+2019: 4923797
+2020: 5499477
+2021: 5846924
+2022: 4908947
+2023: 3875316
+2024: 3817269
+2025: 3834858

@@ -1,0 +1,71 @@
+year,step,n
+2019,all records,4050117
+2019,purchase (15 = 1),2205069
+2019,"conventional, no federal guarantee (16 = 1)",2203570
+2019,first lien (39 = 1),2203570
+2019,owner-occupied (35 = 1),1935701
+2019,1-4 units (45 in 1-4),1935701
+2019,not manufactured (38 = 1),1920152
+2019,originated in acquisition year (43 = 1),1695803
+2019,"income ratio, income and AMI present",1695795
+2019,county matched to loan-limit file,1695795
+2020,all records,8637597
+2020,purchase (15 = 1),2610360
+2020,"conventional, no federal guarantee (16 = 1)",2608145
+2020,first lien (39 = 1),2608145
+2020,owner-occupied (35 = 1),2271694
+2020,1-4 units (45 in 1-4),2271694
+2020,not manufactured (38 = 1),2254242
+2020,originated in acquisition year (43 = 1),2071951
+2020,"income ratio, income and AMI present",2071946
+2020,county matched to loan-limit file,2071946
+2021,all records,9029722
+2021,purchase (15 = 1),2863673
+2021,"conventional, no federal guarantee (16 = 1)",2862055
+2021,first lien (39 = 1),2862055
+2021,owner-occupied (35 = 1),2507999
+2021,1-4 units (45 in 1-4),2507999
+2021,not manufactured (38 = 1),2484591
+2021,originated in acquisition year (43 = 1),2287976
+2021,"income ratio, income and AMI present",2287967
+2021,county matched to loan-limit file,2287967
+2022,all records,3837778
+2022,purchase (15 = 1),2189453
+2022,"conventional, no federal guarantee (16 = 1)",2188779
+2022,first lien (39 = 1),2188779
+2022,owner-occupied (35 = 1),1927408
+2022,1-4 units (45 in 1-4),1927408
+2022,not manufactured (38 = 1),1905162
+2022,originated in acquisition year (43 = 1),1708967
+2022,"income ratio, income and AMI present",1708961
+2022,county matched to loan-limit file,1708929
+2023,all records,1938185
+2023,purchase (15 = 1),1611057
+2023,"conventional, no federal guarantee (16 = 1)",1610689
+2023,first lien (39 = 1),1610689
+2023,owner-occupied (35 = 1),1462071
+2023,1-4 units (45 in 1-4),1462071
+2023,not manufactured (38 = 1),1444245
+2023,originated in acquisition year (43 = 1),1330487
+2023,"income ratio, income and AMI present",1330485
+2023,county matched to loan-limit file,1330485
+2024,all records,2010248
+2024,purchase (15 = 1),1597090
+2024,"conventional, no federal guarantee (16 = 1)",1596806
+2024,first lien (39 = 1),1596806
+2024,owner-occupied (35 = 1),1463417
+2024,1-4 units (45 in 1-4),1463417
+2024,not manufactured (38 = 1),1445908
+2024,originated in acquisition year (43 = 1),1345749
+2024,"income ratio, income and AMI present",1345747
+2024,county matched to loan-limit file,1330658
+2025,all records,2093767
+2025,purchase (15 = 1),1522061
+2025,"conventional, no federal guarantee (16 = 1)",1521817
+2025,first lien (39 = 1),1521817
+2025,owner-occupied (35 = 1),1414779
+2025,1-4 units (45 in 1-4),1414779
+2025,not manufactured (38 = 1),1397191
+2025,originated in acquisition year (43 = 1),1278728
+2025,"income ratio, income and AMI present",1278725
+2025,county matched to loan-limit file,1264001

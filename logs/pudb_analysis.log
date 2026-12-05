@@ -1,0 +1,495 @@
+[pudb 2019] fhlmc_sf2019c_loans.txt: 1,759,865 records (fixed width 238)
+[pudb 2019] fnma_sf2019c_loans.txt: 2,290,252 records (fixed width 238)
+[pudb 2019] loan-limit match 100.00%; unmatched states: {}
+[pudb 2019] analysis rows 1,695,795
+ year                field  code                              label       n    share
+ 2019   15 Purpose of Loan     1                           Purchase 2205069 0.544446
+ 2019   15 Purpose of Loan     2 Refinancing (not cash-out/unknown)  982200 0.242512
+ 2019   15 Purpose of Loan     4    Home improvement/rehabilitation    2031 0.000501
+ 2019   15 Purpose of Loan     7             Refinancing (cash-out)  860817 0.212541
+ 2019 16 Federal Guarantee     1                 Conventional/Other 4048497 0.999600
+ 2019 16 Federal Guarantee     2                        FHA-insured     146 0.000036
+ 2019 16 Federal Guarantee     3                      VA-guaranteed     172 0.000042
+ 2019 16 Federal Guarantee     4                 FSA/RHS-guaranteed    1302 0.000321
+ 2019    35 Occupancy Code     1 Principal residence/owner-occupied 3635627 0.897660
+ 2019    35 Occupancy Code     2                        Second home  165314 0.040817
+ 2019    35 Occupancy Code     3                Investment property  249176 0.061523
+ 2019     38 Property Type     1      1-4 family (not manufactured) 4022666 0.993222
+ 2019     38 Property Type     2               Manufactured housing   27451 0.006778
+ 2019       39 Lien Status     1                         First lien 4050117 1.000000
+ 2019   45 Number of Units     1                                  1 3978665 0.982358
+ 2019   45 Number of Units     2                                  2   51911 0.012817
+ 2019   45 Number of Units     3                                  3   10935 0.002700
+ 2019   45 Number of Units     4                                  4    8606 0.002125
+ year                                        step       n
+ 2019                                 all records 4050117
+ 2019                           purchase (15 = 1) 2205069
+ 2019 conventional, no federal guarantee (16 = 1) 2203570
+ 2019                         first lien (39 = 1) 2203570
+ 2019                     owner-occupied (35 = 1) 1935701
+ 2019                       1-4 units (45 in 1-4) 1935701
+ 2019                   not manufactured (38 = 1) 1920152
+ 2019     originated in acquisition year (43 = 1) 1695803
+ 2019        income ratio, income and AMI present 1695795
+ 2019           county matched to loan-limit file 1695795
+[pudb 2020] 2020_PUDB_CORR/fhlmc_sf2020c_loans.txt: 3,779,972 records (fixed width 238)
+[pudb 2020] 2020_PUDB_CORR/fnma_sf2020c_loans.txt: 4,857,625 records (fixed width 238)
+[pudb 2020] loan-limit match 100.00%; unmatched states: {}
+[pudb 2020] analysis rows 2,071,946
+ year                field  code                              label       n    share
+ 2020   15 Purpose of Loan     1                           Purchase 2610360 0.302209
+ 2020   15 Purpose of Loan     2 Refinancing (not cash-out/unknown) 4313732 0.499413
+ 2020   15 Purpose of Loan     4    Home improvement/rehabilitation    2756 0.000319
+ 2020   15 Purpose of Loan     7             Refinancing (cash-out) 1710749 0.198058
+ 2020 16 Federal Guarantee     1                 Conventional/Other 8635078 0.999708
+ 2020 16 Federal Guarantee     2                        FHA-insured     306 0.000035
+ 2020 16 Federal Guarantee     3                      VA-guaranteed     335 0.000039
+ 2020 16 Federal Guarantee     4                 FSA/RHS-guaranteed    1878 0.000217
+ 2020    35 Occupancy Code     1 Principal residence/owner-occupied 7893889 0.913899
+ 2020    35 Occupancy Code     2                        Second home  307426 0.035592
+ 2020    35 Occupancy Code     3                Investment property  436282 0.050510
+ 2020     38 Property Type     1      1-4 family (not manufactured) 8597693 0.995380
+ 2020     38 Property Type     2               Manufactured housing   39904 0.004620
+ 2020       39 Lien Status     1                         First lien 8637597 1.000000
+ 2020   45 Number of Units     1                                  1 8510038 0.985232
+ 2020   45 Number of Units     2                                  2   91073 0.010544
+ 2020   45 Number of Units     3                                  3   19611 0.002270
+ 2020   45 Number of Units     4                                  4   16875 0.001954
+ year                                        step       n
+ 2020                                 all records 8637597
+ 2020                           purchase (15 = 1) 2610360
+ 2020 conventional, no federal guarantee (16 = 1) 2608145
+ 2020                         first lien (39 = 1) 2608145
+ 2020                     owner-occupied (35 = 1) 2271694
+ 2020                       1-4 units (45 in 1-4) 2271694
+ 2020                   not manufactured (38 = 1) 2254242
+ 2020     originated in acquisition year (43 = 1) 2071951
+ 2020        income ratio, income and AMI present 2071946
+ 2020           county matched to loan-limit file 2071946
+[pudb 2021] fhlmc_sf2021c_loans.txt: 4,216,913 records (fixed width 238)
+[pudb 2021] fnma_sf2021c_loans.txt: 4,812,809 records (fixed width 238)
+[pudb 2021] loan-limit match 100.00%; unmatched states: {}
+[pudb 2021] analysis rows 2,287,967
+ year                field  code                              label       n        share
+ 2021   15 Purpose of Loan     1                           Purchase 2863673 3.171386e-01
+ 2021   15 Purpose of Loan     2 Refinancing (not cash-out/unknown) 3855576 4.269872e-01
+ 2021   15 Purpose of Loan     4    Home improvement/rehabilitation    2869 3.177285e-04
+ 2021   15 Purpose of Loan     7             Refinancing (cash-out) 2307603 2.555564e-01
+ 2021   15 Purpose of Loan     9                                N/A       1 1.107454e-07
+ 2021 16 Federal Guarantee     1                 Conventional/Other 9027755 9.997822e-01
+ 2021 16 Federal Guarantee     2                        FHA-insured     341 3.776417e-05
+ 2021 16 Federal Guarantee     3                      VA-guaranteed     376 4.164026e-05
+ 2021 16 Federal Guarantee     4                 FSA/RHS-guaranteed    1250 1.384317e-04
+ 2021    35 Occupancy Code     1 Principal residence/owner-occupied 8251342 9.137980e-01
+ 2021    35 Occupancy Code     2                        Second home  305333 3.381422e-02
+ 2021    35 Occupancy Code     3                Investment property  473047 5.238777e-02
+ 2021     38 Property Type     1      1-4 family (not manufactured) 8971302 9.935303e-01
+ 2021     38 Property Type     2               Manufactured housing   58420 6.469745e-03
+ 2021       39 Lien Status     1                         First lien 9029722 1.000000e+00
+ 2021   45 Number of Units     1                                  1 8881740 9.836117e-01
+ 2021   45 Number of Units     2                                  2  108860 1.205574e-02
+ 2021   45 Number of Units     3                                  3   22457 2.487009e-03
+ 2021   45 Number of Units     4                                  4   16665 1.845572e-03
+ year                                        step       n
+ 2021                                 all records 9029722
+ 2021                           purchase (15 = 1) 2863673
+ 2021 conventional, no federal guarantee (16 = 1) 2862055
+ 2021                         first lien (39 = 1) 2862055
+ 2021                     owner-occupied (35 = 1) 2507999
+ 2021                       1-4 units (45 in 1-4) 2507999
+ 2021                   not manufactured (38 = 1) 2484591
+ 2021     originated in acquisition year (43 = 1) 2287976
+ 2021        income ratio, income and AMI present 2287967
+ 2021           county matched to loan-limit file 2287967
+[pudb 2022] fhlmc_sf2022c_loans.txt: 1,800,763 records (fixed width 236)
+[pudb 2022] fnma_sf2022c_loans.txt: 2,037,015 records (fixed width 236)
+[pudb 2022] loan-limit match 100.00%; unmatched states: {np.int32(2): 32}
+[pudb 2022] analysis rows 1,708,929
+ year                field  code                              label       n    share
+ 2022   15 Purpose of Loan     1                           Purchase 2189453 0.570500
+ 2022   15 Purpose of Loan     2 Refinancing (not cash-out/unknown)  553352 0.144186
+ 2022   15 Purpose of Loan     4    Home improvement/rehabilitation    1547 0.000403
+ 2022   15 Purpose of Loan     7             Refinancing (cash-out) 1093426 0.284911
+ 2022 16 Federal Guarantee     1                 Conventional/Other 3837027 0.999804
+ 2022 16 Federal Guarantee     2                        FHA-insured      92 0.000024
+ 2022 16 Federal Guarantee     3                      VA-guaranteed     107 0.000028
+ 2022 16 Federal Guarantee     4                 FSA/RHS-guaranteed     552 0.000144
+ 2022    35 Occupancy Code     1 Principal residence/owner-occupied 3418187 0.890668
+ 2022    35 Occupancy Code     2                        Second home  113968 0.029696
+ 2022    35 Occupancy Code     3                Investment property  305623 0.079635
+ 2022     38 Property Type     1      1-4 family (not manufactured) 3797763 0.989573
+ 2022     38 Property Type     2               Manufactured housing   40015 0.010427
+ 2022       39 Lien Status     1                         First lien 3837778 1.000000
+ 2022   45 Number of Units     1                                  1 3757270 0.979022
+ 2022   45 Number of Units     2                                  2   58158 0.015154
+ 2022   45 Number of Units     3                                  3   12728 0.003317
+ 2022   45 Number of Units     4                                  4    9622 0.002507
+ year                                        step       n
+ 2022                                 all records 3837778
+ 2022                           purchase (15 = 1) 2189453
+ 2022 conventional, no federal guarantee (16 = 1) 2188779
+ 2022                         first lien (39 = 1) 2188779
+ 2022                     owner-occupied (35 = 1) 1927408
+ 2022                       1-4 units (45 in 1-4) 1927408
+ 2022                   not manufactured (38 = 1) 1905162
+ 2022     originated in acquisition year (43 = 1) 1708967
+ 2022        income ratio, income and AMI present 1708961
+ 2022           county matched to loan-limit file 1708929
+[pudb 2023] fhlmc_sf2023c_loans.txt: 954,240 records (fixed width 238)
+[pudb 2023] fnma_sf2023c_loans.txt: 983,945 records (fixed width 238)
+[pudb 2023] loan-limit match 100.00%; unmatched states: {}
+[pudb 2023] analysis rows 1,330,485
+ year                field  code                              label       n    share
+ 2023   15 Purpose of Loan     1                           Purchase 1611057 0.831219
+ 2023   15 Purpose of Loan     2 Refinancing (not cash-out/unknown)   82355 0.042491
+ 2023   15 Purpose of Loan     4    Home improvement/rehabilitation     493 0.000254
+ 2023   15 Purpose of Loan     7             Refinancing (cash-out)  244280 0.126035
+ 2023 16 Federal Guarantee     1                 Conventional/Other 1937794 0.999798
+ 2023 16 Federal Guarantee     2                        FHA-insured      80 0.000041
+ 2023 16 Federal Guarantee     3                      VA-guaranteed      47 0.000024
+ 2023 16 Federal Guarantee     4                 FSA/RHS-guaranteed     264 0.000136
+ 2023    35 Occupancy Code     1 Principal residence/owner-occupied 1747489 0.901611
+ 2023    35 Occupancy Code     2                        Second home   43668 0.022530
+ 2023    35 Occupancy Code     3                Investment property  147028 0.075859
+ 2023     38 Property Type     1      1-4 family (not manufactured) 1913750 0.987393
+ 2023     38 Property Type     2               Manufactured housing   24435 0.012607
+ 2023       39 Lien Status     1                         First lien 1938185 1.000000
+ 2023   45 Number of Units     1                                  1 1902464 0.981570
+ 2023   45 Number of Units     2                                  2   26483 0.013664
+ 2023   45 Number of Units     3                                  3    5434 0.002804
+ 2023   45 Number of Units     4                                  4    3804 0.001963
+ year                                        step       n
+ 2023                                 all records 1938185
+ 2023                           purchase (15 = 1) 1611057
+ 2023 conventional, no federal guarantee (16 = 1) 1610689
+ 2023                         first lien (39 = 1) 1610689
+ 2023                     owner-occupied (35 = 1) 1462071
+ 2023                       1-4 units (45 in 1-4) 1462071
+ 2023                   not manufactured (38 = 1) 1444245
+ 2023     originated in acquisition year (43 = 1) 1330487
+ 2023        income ratio, income and AMI present 1330485
+ 2023           county matched to loan-limit file 1330485
+[pudb 2024] 2024_PUDB/fhlmc_sf2024c_loans.txt: 1,028,135 records (fixed width 239)
+[pudb 2024] 2024_PUDB/fnma_sf2024c_loans.txt: 982,113 records (fixed width 239)
+[pudb 2024] loan-limit match 98.88%; unmatched states: {np.int32(9): 15089}
+[pudb 2024] analysis rows 1,330,658
+ year                field  code                              label       n    share
+ 2024   15 Purpose of Loan     1                           Purchase 1597090 0.794474
+ 2024   15 Purpose of Loan     2 Refinancing (not cash-out/unknown)  157486 0.078342
+ 2024   15 Purpose of Loan     4    Home improvement/rehabilitation     580 0.000289
+ 2024   15 Purpose of Loan     7             Refinancing (cash-out)  255092 0.126896
+ 2024 16 Federal Guarantee     1                 Conventional/Other 2009959 0.999856
+ 2024 16 Federal Guarantee     2                        FHA-insured      53 0.000026
+ 2024 16 Federal Guarantee     3                      VA-guaranteed      20 0.000010
+ 2024 16 Federal Guarantee     4                 FSA/RHS-guaranteed     216 0.000107
+ 2024    35 Occupancy Code     1 Principal residence/owner-occupied 1835735 0.913188
+ 2024    35 Occupancy Code     2                        Second home   38275 0.019040
+ 2024    35 Occupancy Code     3                Investment property  136238 0.067772
+ 2024     38 Property Type     1      1-4 family (not manufactured) 1984594 0.987238
+ 2024     38 Property Type     2               Manufactured housing   25654 0.012762
+ 2024       39 Lien Status     1                         First lien 2010248 1.000000
+ 2024   45 Number of Units     1                                  1 1969116 0.979539
+ 2024   45 Number of Units     2                                  2   30096 0.014971
+ 2024   45 Number of Units     3                                  3    6557 0.003262
+ 2024   45 Number of Units     4                                  4    4479 0.002228
+ year                                        step       n
+ 2024                                 all records 2010248
+ 2024                           purchase (15 = 1) 1597090
+ 2024 conventional, no federal guarantee (16 = 1) 1596806
+ 2024                         first lien (39 = 1) 1596806
+ 2024                     owner-occupied (35 = 1) 1463417
+ 2024                       1-4 units (45 in 1-4) 1463417
+ 2024                   not manufactured (38 = 1) 1445908
+ 2024     originated in acquisition year (43 = 1) 1345749
+ 2024        income ratio, income and AMI present 1345747
+ 2024           county matched to loan-limit file 1330658
+[pudb 2025] 2025_pudb_sf_ctf.csv: 2,093,767 records (CSV)
+[pudb 2025] loan-limit match 98.85%; unmatched states: {np.int32(9): 14724}
+[pudb 2025] analysis rows 1,264,001
+ year                field  code                              label       n    share
+ 2025   15 Purpose of Loan     1                           Purchase 1522061 0.726949
+ 2025   15 Purpose of Loan     2 Refinancing (not cash-out/unknown)  279814 0.133641
+ 2025   15 Purpose of Loan     4    Home improvement/rehabilitation     545 0.000260
+ 2025   15 Purpose of Loan     7             Refinancing (cash-out)  291347 0.139150
+ 2025 16 Federal Guarantee     1                 Conventional/Other 2093516 0.999880
+ 2025 16 Federal Guarantee     2                        FHA-insured      45 0.000021
+ 2025 16 Federal Guarantee     3                      VA-guaranteed      17 0.000008
+ 2025 16 Federal Guarantee     4                 FSA/RHS-guaranteed     189 0.000090
+ 2025    35 Occupancy Code     1 Principal residence/owner-occupied 1937451 0.925342
+ 2025    35 Occupancy Code     2                        Second home   37069 0.017704
+ 2025    35 Occupancy Code     3                Investment property  119247 0.056953
+ 2025     38 Property Type     1      1-4 family (not manufactured) 2064787 0.986159
+ 2025     38 Property Type     2               Manufactured housing   28093 0.013417
+ 2025     38 Property Type     9                            Unknown     887 0.000424
+ 2025       39 Lien Status     1                         First lien 2093767 1.000000
+ 2025   45 Number of Units     1                                  1 2054581 0.981284
+ 2025   45 Number of Units     2                                  2   28886 0.013796
+ 2025   45 Number of Units     3                                  3    6151 0.002938
+ 2025   45 Number of Units     4                                  4    4149 0.001982
+ year                                        step       n
+ 2025                                 all records 2093767
+ 2025                           purchase (15 = 1) 1522061
+ 2025 conventional, no federal guarantee (16 = 1) 1521817
+ 2025                         first lien (39 = 1) 1521817
+ 2025                     owner-occupied (35 = 1) 1414779
+ 2025                       1-4 units (45 in 1-4) 1414779
+ 2025                   not manufactured (38 = 1) 1397191
+ 2025     originated in acquisition year (43 = 1) 1278728
+ 2025        income ratio, income and AMI present 1278725
+ 2025           county matched to loan-limit file 1264001
+[pudb] 11,689,781 loans, years [np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024), np.int64(2025)]/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 12 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 7 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 19 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 10 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 12 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 22 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 10 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 6 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 16 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 8 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 11 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 19 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 29 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 8 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 37 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 83 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 37 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 120 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 9 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 13 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 22 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+
+ year   loans  counties  counties_not_in_fhfa_file  loan_match_MI_same_year  county_match_MI_same_year  loan_match_MI_prior_year  county_match_MI_prior_year
+ 2019 1695795      3166                          1                 0.998032                   0.986102                  0.001029                    0.006001
+ 2020 2071946      3164                          1                 0.998258                   0.988938                  0.008299                    0.009166
+ 2021 2287967      3174                          1                 0.997816                   0.988028                  0.008815                    0.013863
+ 2022 1708929      3182                          0                 0.997566                   0.988058                  0.000204                    0.000943
+ 2023 1330485      3161                          0                 0.998175                   0.990193                  0.000525                    0.001265
+ 2024 1330658      3153                          0                 1.000000                   1.000000                  0.003478                    0.013638
+ 2025 1264001      3156                          0                 1.000000                   1.000000                  0.001653                    0.002218
+       source  year  high_cost      n  share_fannie    R_p10    R_p25    R_p50    R_p75    R_p90  share_within_5pct_below_cutoff  share_within_5pct_above_cutoff  share_at_exact_cutoff
+HMDA GSE-sold  2019          0 354114      0.537674 0.804455 0.892308 1.052632 1.233859 1.358025                        0.076046                        0.074083               0.000734
+         PUDB  2019          0 577927      0.559690 0.804600 0.891600 1.050200 1.232500 1.357700                        0.076596                        0.074636               0.000735
+HMDA GSE-sold  2020          0 497157      0.622160 0.805785 0.895884 1.054913 1.234568 1.358025                        0.080085                        0.075204               0.002088
+         PUDB  2020          0 695498      0.588338 0.805500 0.896200 1.055100 1.234800 1.358000                        0.080429                        0.074795               0.002086
+HMDA GSE-sold  2021          0 547014      0.561170 0.805471 0.897436 1.054650 1.233672 1.356784                        0.079109                        0.075161               0.001601
+         PUDB  2021          0 795352      0.524543 0.806200 0.898500 1.057700 1.236900 1.359200                        0.078654                        0.075520               0.001552
+HMDA GSE-sold  2022          0 436230      0.566999 0.807834 0.898770 1.057471 1.235154 1.357309                        0.077920                        0.077189               0.001190
+         PUDB  2022          0 630094      0.540223 0.809100 0.900100 1.060200 1.238100 1.359000                        0.077958                        0.076503               0.001182
+HMDA GSE-sold  2023          0 315364      0.539329 0.806608 0.895813 1.056701 1.237024 1.360255                        0.079657                        0.073594               0.001744
+         PUDB  2023          0 470771      0.495062 0.807000 0.896900 1.058100 1.237400 1.360500                        0.079608                        0.073821               0.001619
+HMDA GSE-sold  2024          0 310491      0.511770 0.800386 0.889507 1.047992 1.232877 1.357210                        0.080154                        0.072005               0.001707
+         PUDB  2024          0 470321      0.489889 0.802100 0.894700 1.056200 1.238500 1.360100                        0.079065                        0.072240               0.001722
+HMDA GSE-sold  2025          0 296491      0.478817 0.800843 0.885046 1.040243 1.225490 1.352941                        0.081055                        0.072623               0.001170
+         PUDB  2025          0 449791      0.475325 0.803900 0.891400 1.049600 1.232900 1.356800                        0.080015                        0.073547               0.001172
+HMDA GSE-sold  2019          1 103520      0.541654 0.808190 0.904198 1.061947 1.237890 1.356932                        0.073271                        0.067137               0.001845
+         PUDB  2019          1 164586      0.563474 0.807700 0.900800 1.058800 1.236900 1.356300                        0.072376                        0.066233               0.001847
+HMDA GSE-sold  2020          1 149773      0.597124 0.815789 0.911917 1.070175 1.245614 1.363073                        0.071007                        0.071588               0.005749
+         PUDB  2020          1 201219      0.564345 0.813100 0.908100 1.067400 1.243500 1.361000                        0.070167                        0.071181               0.005387
+HMDA GSE-sold  2021          1 158888      0.576532 0.812785 0.905983 1.065327 1.240458 1.358885                        0.072957                        0.066053               0.000850
+         PUDB  2021          1 214157      0.530331 0.812700 0.905900 1.065300 1.240500 1.358400                        0.072615                        0.065685               0.000766
+HMDA GSE-sold  2022          1  99831      0.578247 0.811388 0.906902 1.065520 1.235955 1.356717                        0.073434                        0.066472               0.001182
+         PUDB  2022          1 138397      0.554217 0.811400 0.906900 1.065500 1.236000 1.357400                        0.073289                        0.066569               0.001228
+HMDA GSE-sold  2023          1  73100      0.543037 0.816853 0.912392 1.067729 1.238165 1.359361                        0.075212                        0.067346               0.000082
+         PUDB  2023          1 104326      0.512183 0.816900 0.914900 1.070600 1.238200 1.359300                        0.075590                        0.068343               0.000067
+HMDA GSE-sold  2024          1  63789      0.515826 0.812883 0.915605 1.072596 1.237189 1.357921                        0.075954                        0.066046               0.000925
+         PUDB  2024          1  95709      0.492587 0.817500 0.922000 1.079100 1.242600 1.362300                        0.076346                        0.068823               0.001045
+HMDA GSE-sold  2025          1  57603      0.474559 0.813704 0.909091 1.066079 1.234832 1.358294                        0.071663                        0.065170               0.000451
+         PUDB  2025          1  88345      0.467791 0.818000 0.914700 1.070700 1.238500 1.362300                        0.071425                        0.066670               0.000419
+          cutoff sample outcome             group       N       tau   tau_se
+c100_nonhighcost   main    rate              fthb  552360 -0.021079 0.006609
+c100_nonhighcost   main    rate            repeat  510733  0.000046 0.006741
+c100_nonhighcost   main    rate fthb_minus_repeat 1063093 -0.021125 0.009065
+c100_nonhighcost main points              fthb 303602 -96.627391 33.224891
+c100_nonhighcost main points            repeat 252157 -18.715208 45.067743
+c100_nonhighcost main points fthb_minus_repeat 555759 -77.912183 55.848335
+c100_nonhighcost drop_2019 rate              fthb 464967 -0.019657 0.006687
+c100_nonhighcost drop_2019 rate            repeat 420703  0.002727 0.006822
+c100_nonhighcost drop_2019 rate fthb_minus_repeat 885670 -0.022384 0.009163
+c100_nonhighcost drop_2019 points              fthb 251574 -89.489096 33.992420
+c100_nonhighcost drop_2019 points            repeat 204353  -6.292253 45.722118
+c100_nonhighcost drop_2019 points fthb_minus_repeat 455927 -83.196843 57.005402
+c100_nonhighcost ltv_le80 rate              fthb 166563 -0.028899 0.011662
+c100_nonhighcost ltv_le80 rate            repeat 295730 -0.001749 0.008571
+c100_nonhighcost ltv_le80 rate fthb_minus_repeat 462293 -0.027150 0.013746
+c100_nonhighcost ltv_le80 points              fthb  85153 -94.278565 62.466823
+c100_nonhighcost ltv_le80 points            repeat 146213   5.092552 60.330608
+c100_nonhighcost ltv_le80 points fthb_minus_repeat 231366 -99.371117 86.386571
+c100_nonhighcost ltv_gt80 rate              fthb 385770 -0.018605 0.007763
+c100_nonhighcost ltv_gt80 rate            repeat 214975  0.000673 0.011406
+c100_nonhighcost ltv_gt80 rate fthb_minus_repeat 600745 -0.019278 0.014055/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 17 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 67 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 84 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 2 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 5 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 4 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 2 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 2 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 4 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 5 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 5 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 5 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 7 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 5 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 12 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 13 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 13 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 26 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 6 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 5 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 11 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 11 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 10 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 21 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 8 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 12 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 20 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 18 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 12 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 30 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 11 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 11 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 22 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 9 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 18 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 27 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 1 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 1 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 2 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 2 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 5 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 5 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 5 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 2 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 6 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 5 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 12 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 1 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+
+c100_nonhighcost ltv_gt80 points              fthb 218359 -97.178559 40.767035
+c100_nonhighcost ltv_gt80 points            repeat 105852 -74.964567 66.227532
+c100_nonhighcost ltv_gt80 points fthb_minus_repeat 324211 -22.213993 78.629528
+c120_highcost main rate              fthb 141702 -0.030623 0.012328
+c120_highcost main rate            repeat  98396  0.011421 0.015010
+c120_highcost main rate fthb_minus_repeat 240098 -0.042044 0.019992
+c120_highcost main points              fthb  75428  -52.589590 114.865762
+c120_highcost main points            repeat  48860  277.204744 138.016446
+c120_highcost main points fthb_minus_repeat 124288 -329.794334 180.964660
+c120_highcost drop_2019 rate              fthb 117376 -0.035592 0.012571
+c120_highcost drop_2019 rate            repeat  78479  0.009405 0.014664
+c120_highcost drop_2019 rate fthb_minus_repeat 195855 -0.044997 0.020084
+c120_highcost drop_2019 points              fthb 61540  -76.785680 119.838421
+c120_highcost drop_2019 points            repeat 38024  232.757811 137.390329
+c120_highcost drop_2019 points fthb_minus_repeat 99564 -309.543492 183.636475
+c120_highcost ltv_le80 rate              fthb  61132 -0.017814 0.017844
+c120_highcost ltv_le80 rate            repeat  62182  0.028109 0.019678
+c120_highcost ltv_le80 rate fthb_minus_repeat 123314 -0.045923 0.026686
+c120_highcost ltv_le80 points              fthb 31493 -201.541289 143.761609
+c120_highcost ltv_le80 points            repeat 30851  -91.402698 151.124100
+c120_highcost ltv_le80 points fthb_minus_repeat 62344 -110.138591 209.392807
+c120_highcost ltv_gt80 rate              fthb  80557 -0.049182 0.016944
+c120_highcost ltv_gt80 rate            repeat  36191 -0.028428 0.026264
+c120_highcost ltv_gt80 rate fthb_minus_repeat 116748 -0.020754 0.033330
+c120_highcost ltv_gt80 points              fthb 43921   43.370788 167.283536
+c120_highcost ltv_gt80 points            repeat 17992 1007.502172 290.716565
+c120_highcost ltv_gt80 points fthb_minus_repeat 61913 -964.131385 332.242987
+          cutoff                                         period  fthb_share_below_10  n_below_10  fthb_share_below_5  n_below_5  fthb_share_above_10   hmda_tau  hmda_tau_se  fthb_share_post  implied_fthb_effect  implied_fthb_effect_se  fthb_comp_tau  fthb_comp_tau_se  fthb_comp_pre_jump  fthb_comp_N
+c100_nonhighcost                                            pre             0.511028    329575.0            0.502716   162736.0             0.486498        NaN          NaN              NaN                  NaN                     NaN            NaN               NaN                 NaN          NaN
+c100_nonhighcost                                           2022             0.524048     99863.0            0.519004    49121.0             0.506867        NaN          NaN              NaN                  NaN                     NaN            NaN               NaN                 NaN          NaN
+c100_nonhighcost                                           post             0.571237    224688.0            0.561006   110653.0             0.526466        NaN          NaN              NaN                  NaN                     NaN            NaN               NaN                 NaN          NaN
+c100_nonhighcost   HMDA total_loan_costs: tau / post FTHB share                  NaN         NaN                 NaN        NaN                  NaN -49.080687    22.848813         0.571237           -85.920073               39.998863            NaN               NaN                 NaN          NaN
+c100_nonhighcost    HMDA discount_points: tau / post FTHB share                  NaN         NaN                 NaN        NaN                  NaN -71.619656    20.350990         0.571237          -125.376527               35.626203            NaN               NaN                 NaN          NaN
+c100_nonhighcost      HMDA interest_rate: tau / post FTHB share                  NaN         NaN                 NaN        NaN                  NaN  -0.011254     0.005159         0.571237            -0.019701                0.009030            NaN               NaN                 NaN          NaN
+c100_nonhighcost diff-in-disc in FTHB share (composition check)                  NaN         NaN                 NaN        NaN                  NaN        NaN          NaN              NaN                  NaN                     NaN       0.017384          0.004346            0.000448    1063190.0
+   c120_highcost                                            pre             0.576581     82651.0            0.573847    41579.0             0.560761        NaN          NaN              NaN                  NaN                     NaN            NaN               NaN                 NaN          NaN
+   c120_highcost                                           2022             0.607111     20390.0            0.608597    10143.0             0.588325        NaN          NaN              NaN                  NaN                     NaN            NaN               NaN                 NaN          NaN
+   c120_highcost                                           post             0.655953     43494.0            0.644050    21503.0             0.603290        NaN          NaN              NaN                  NaN                     NaN            NaN               NaN                 NaN          NaN
+   c120_highcost   HMDA total_loan_costs: tau / post FTHB share                  NaN         NaN                 NaN        NaN                  NaN 204.568719    79.474964         0.655953           311.865120              121.159625            NaN               NaN                 NaN          NaN
+   c120_highcost    HMDA discount_points: tau / post FTHB share                  NaN         NaN                 NaN        NaN                  NaN -53.348619    49.429231         0.655953           -81.329998               75.354889            NaN               NaN                 NaN          NaN
+   c120_highcost      HMDA interest_rate: tau / post FTHB share                  NaN         NaN                 NaN        NaN                  NaN  -0.015713     0.009236         0.655953            -0.023954                0.014081            NaN               NaN                 NaN          NaN
+   c120_highcost diff-in-disc in FTHB share (composition check)                  NaN         NaN                 NaN        NaN                  NaN        NaN          NaN              NaN                  NaN                     NaN       0.031153          0.011102            0.000919     240134.0

@@ -1,0 +1,14 @@
+# downloaded data and intermediate files (about 10 GB; recreated by run_all.sh)
+data/
+work/
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+# archives
+*.zip

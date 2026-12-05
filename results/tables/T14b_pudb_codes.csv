@@ -1,0 +1,129 @@
+year,field,code,label,n,share
+2019,15 Purpose of Loan,1,Purchase,2205069,0.5444457530486156
+2019,15 Purpose of Loan,2,Refinancing (not cash-out/unknown),982200,0.24251151263037588
+2019,15 Purpose of Loan,4,Home improvement/rehabilitation,2031,0.0005014669946571914
+2019,15 Purpose of Loan,7,Refinancing (cash-out),860817,0.2125412673263513
+2019,16 Federal Guarantee,1,Conventional/Other,4048497,0.9996000115552217
+2019,16 Federal Guarantee,2,FHA-insured,146,3.6048341319522373e-05
+2019,16 Federal Guarantee,3,VA-guaranteed,172,4.246790895176609e-05
+2019,16 Federal Guarantee,4,FSA/RHS-guaranteed,1302,0.0003214721945069735
+2019,35 Occupancy Code,1,Principal residence/owner-occupied,3635627,0.8976597466196655
+2019,35 Occupancy Code,2,Second home,165314,0.040817092444489875
+2019,35 Occupancy Code,3,Investment property,249176,0.06152316093584457
+2019,38 Property Type,1,1-4 family (not manufactured),4022666,0.9932221711125876
+2019,38 Property Type,2,Manufactured housing,27451,0.006777828887412388
+2019,39 Lien Status,1,First lien,4050117,1.0
+2019,45 Number of Units,1,1,3978665,0.9823580405208047
+2019,45 Number of Units,2,2,51911,0.012817160590669356
+2019,45 Number of Units,3,3,10935,0.0026999220022532683
+2019,45 Number of Units,4,4,8606,0.002124876886272668
+2020,15 Purpose of Loan,1,Purchase,2610360,0.30220905189255765
+2020,15 Purpose of Loan,2,Refinancing (not cash-out/unknown),4313732,0.4994134363990355
+2020,15 Purpose of Loan,4,Home improvement/rehabilitation,2756,0.000319070222887222
+2020,15 Purpose of Loan,7,Refinancing (cash-out),1710749,0.19805844148551965
+2020,16 Federal Guarantee,1,Conventional/Other,8635078,0.999708367963914
+2020,16 Federal Guarantee,2,FHA-insured,306,3.542651966744918e-05
+2020,16 Federal Guarantee,3,VA-guaranteed,335,3.878393493005057e-05
+2020,16 Federal Guarantee,4,FSA/RHS-guaranteed,1878,0.00021742158148846258
+2020,35 Occupancy Code,1,Principal residence/owner-occupied,7893889,0.913898738271767
+2020,35 Occupancy Code,2,Second home,307426,0.035591611880017096
+2020,35 Occupancy Code,3,Investment property,436282,0.05050964984821589
+2020,38 Property Type,1,1-4 family (not manufactured),8597693,0.9953801965986605
+2020,38 Property Type,2,Manufactured housing,39904,0.004619803401339516
+2020,39 Lien Status,1,First lien,8637597,1.0
+2020,45 Number of Units,1,1,8510038,0.9852321195350976
+2020,45 Number of Units,2,2,91073,0.010543788972789538
+2020,45 Number of Units,3,3,19611,0.0022704231280991694
+2020,45 Number of Units,4,4,16875,0.0019536683640137414
+2021,15 Purpose of Loan,1,Purchase,2863673,0.3171385564251037
+2021,15 Purpose of Loan,2,Refinancing (not cash-out/unknown),3855576,0.426987231722084
+2021,15 Purpose of Loan,4,Home improvement/rehabilitation,2869,0.00031772849706779456
+2021,15 Purpose of Loan,7,Refinancing (cash-out),2307603,0.25555637261036385
+2021,15 Purpose of Loan,9,N/A,1,1.1074538064405527e-07
+2021,16 Federal Guarantee,1,Conventional/Other,9027755,0.9997821638362732
+2021,16 Federal Guarantee,2,FHA-insured,341,3.776417479962285e-05
+2021,16 Federal Guarantee,3,VA-guaranteed,376,4.164026312216478e-05
+2021,16 Federal Guarantee,4,FSA/RHS-guaranteed,1250,0.00013843172580506907
+2021,35 Occupancy Code,1,Principal residence/owner-occupied,8251342,0.9137980106142802
+2021,35 Occupancy Code,2,Second home,305333,0.033814219308191326
+2021,35 Occupancy Code,3,Investment property,473047,0.052387770077528414
+2021,38 Property Type,1,1-4 family (not manufactured),8971302,0.9935302548627742
+2021,38 Property Type,2,Manufactured housing,58420,0.006469745137225709
+2021,39 Lien Status,1,First lien,9029722,1.0
+2021,45 Number of Units,1,1,8881740,0.9836116770815314
+2021,45 Number of Units,2,2,108860,0.012055742136911856
+2021,45 Number of Units,3,3,22457,0.0024870090131235492
+2021,45 Number of Units,4,4,16665,0.001845571768433181
+2022,15 Purpose of Loan,1,Purchase,2189453,0.5705001696294053
+2022,15 Purpose of Loan,2,Refinancing (not cash-out/unknown),553352,0.14418551568120927
+2022,15 Purpose of Loan,4,Home improvement/rehabilitation,1547,0.0004030978342155278
+2022,15 Purpose of Loan,7,Refinancing (cash-out),1093426,0.28491121685516985
+2022,16 Federal Guarantee,1,Conventional/Other,3837027,0.9998043138503582
+2022,16 Federal Guarantee,2,FHA-insured,92,2.3972204749727576e-05
+2022,16 Federal Guarantee,3,VA-guaranteed,107,2.7880716393704898e-05
+2022,16 Federal Guarantee,4,FSA/RHS-guaranteed,552,0.00014383322849836547
+2022,35 Occupancy Code,1,Principal residence/owner-occupied,3418187,0.890668246052794
+2022,35 Occupancy Code,2,Second home,113968,0.02969635033605383
+2022,35 Occupancy Code,3,Investment property,305623,0.07963540361115208
+2022,38 Property Type,1,1-4 family (not manufactured),3797763,0.9895733937710831
+2022,38 Property Type,2,Manufactured housing,40015,0.010426606228916837
+2022,39 Lien Status,1,First lien,3837778,1.0
+2022,45 Number of Units,1,1,3757270,0.979022236304445
+2022,45 Number of Units,2,2,58158,0.015154081346028874
+2022,45 Number of Units,3,3,12728,0.003316502413636224
+2022,45 Number of Units,4,4,9622,0.002507179935889986
+2023,15 Purpose of Loan,1,Purchase,1611057,0.8312194140394235
+2023,15 Purpose of Loan,2,Refinancing (not cash-out/unknown),82355,0.042490783903497344
+2023,15 Purpose of Loan,4,Home improvement/rehabilitation,493,0.00025436168374020024
+2023,15 Purpose of Loan,7,Refinancing (cash-out),244280,0.12603544037333897
+2023,16 Federal Guarantee,1,Conventional/Other,1937794,0.9997982648715164
+2023,16 Federal Guarantee,2,FHA-insured,80,4.127572961301424e-05
+2023,16 Federal Guarantee,3,VA-guaranteed,47,2.4249491147645863e-05
+2023,16 Federal Guarantee,4,FSA/RHS-guaranteed,264,0.00013620990772294698
+2023,35 Occupancy Code,1,Principal residence/owner-occupied,1747489,0.9016110433214579
+2023,35 Occupancy Code,2,Second home,43668,0.022530357009263823
+2023,35 Occupancy Code,3,Investment property,147028,0.07585859966927821
+2023,38 Property Type,1,1-4 family (not manufactured),1913750,0.987392844336325
+2023,38 Property Type,2,Manufactured housing,24435,0.012607155663675037
+2023,39 Lien Status,1,First lien,1938185,1.0
+2023,45 Number of Units,1,1,1902464,0.981569870781169
+2023,45 Number of Units,2,2,26483,0.0136638143417682
+2023,45 Number of Units,3,3,5434,0.002803653933963992
+2023,45 Number of Units,4,4,3804,0.001962660943098827
+2024,15 Purpose of Loan,1,Purchase,1597090,0.794474114636602
+2024,15 Purpose of Loan,2,Refinancing (not cash-out/unknown),157486,0.0783415777555804
+2024,15 Purpose of Loan,4,Home improvement/rehabilitation,580,0.00028852161524349235
+2024,15 Purpose of Loan,7,Refinancing (cash-out),255092,0.12689578599257406
+2024,16 Federal Guarantee,1,Conventional/Other,2009959,0.999856236643439
+2024,16 Federal Guarantee,2,FHA-insured,53,2.6364906220526026e-05
+2024,16 Federal Guarantee,3,VA-guaranteed,20,9.949021215292839e-06
+2024,16 Federal Guarantee,4,FSA/RHS-guaranteed,216,0.00010744942912516267
+2024,35 Occupancy Code,1,Principal residence/owner-occupied,1835735,0.9131883230327801
+2024,35 Occupancy Code,2,Second home,38275,0.01903993935076667
+2024,35 Occupancy Code,3,Investment property,136238,0.06777173761645329
+2024,38 Property Type,1,1-4 family (not manufactured),1984594,0.9872383904871439
+2024,38 Property Type,2,Manufactured housing,25654,0.012761609512856126
+2024,39 Lien Status,1,First lien,2010248,1.0
+2024,45 Number of Units,1,1,1969116,0.9795388429686287
+2024,45 Number of Units,2,2,30096,0.014971287124772664
+2024,45 Number of Units,3,3,6557,0.0032617866054337574
+2024,45 Number of Units,4,4,4479,0.0022280833011648314
+2025,15 Purpose of Loan,1,Purchase,1522061,0.7269486050740125
+2025,15 Purpose of Loan,2,Refinancing (not cash-out/unknown),279814,0.13364142237412283
+2025,15 Purpose of Loan,4,Home improvement/rehabilitation,545,0.00026029639401136805
+2025,15 Purpose of Loan,7,Refinancing (cash-out),291347,0.13914967615785329
+2025,16 Federal Guarantee,1,Conventional/Other,2093516,0.999880120376336
+2025,16 Federal Guarantee,2,FHA-insured,45,2.1492362808278094e-05
+2025,16 Federal Guarantee,3,VA-guaranteed,17,8.119337060905057e-06
+2025,16 Federal Guarantee,4,FSA/RHS-guaranteed,189,9.0267923794768e-05
+2025,35 Occupancy Code,1,Principal residence/owner-occupied,1937451,0.9253422181169156
+2025,35 Occupancy Code,2,Second home,37069,0.01770445326533468
+2025,35 Occupancy Code,3,Investment property,119247,0.05695332861774973
+2025,38 Property Type,1,1-4 family (not manufactured),2064787,0.986158918351469
+2025,38 Property Type,2,Manufactured housing,28093,0.01341744329717681
+2025,38 Property Type,9,Unknown,887,0.00042363835135428155
+2025,39 Lien Status,1,First lien,2093767,1.0
+2025,45 Number of Units,1,1,2054581,0.9812844504665514
+2025,45 Number of Units,2,2,28886,0.013796186490664912
+2025,45 Number of Units,3,3,6151,0.0029377671918604125
+2025,45 Number of Units,4,4,4149,0.0019815958509232403

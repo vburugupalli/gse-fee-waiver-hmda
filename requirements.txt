@@ -1,0 +1,9 @@
+duckdb>=1.0
+pandas>=2.2
+pyarrow
+numpy
+matplotlib
+openpyxl
+pyfixest>=0.60
+rddensity
+rdrobust
