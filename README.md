@@ -4,6 +4,8 @@
 
 Vineetha Burugupalli · STAT 7900 Causal Analysis · Kennesaw State University · Fall 2026
 
+The full written report is in [`report/STAT7900_Final_Paper_Burugupalli.docx`](report/STAT7900_Final_Paper_Burugupalli.docx).
+
 ---
 
 ## Overview
@@ -221,6 +223,8 @@ which matches rows by their labels and reports `ALL TABLES MATCH` when every tab
 ```
 .
 ├── README.md
+├── report/
+│   └── STAT7900_Final_Paper_Burugupalli.docx   final project report
 ├── run_all.sh                       one command for the whole pipeline
 ├── requirements.txt                 package requirements
 ├── requirements-lock.txt            exact package versions used for the results
