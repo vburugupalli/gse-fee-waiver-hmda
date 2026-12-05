@@ -284,7 +284,7 @@ which matches rows by their labels and reports `ALL TABLES MATCH` when every tab
 
 ## 11. References
 
-- Bhutta, N., Keys, B. J., and Raajkumar, A. (2026). NBER Working Paper 35907.
+- Bhutta, N., Keys, B. J., and Raajkumar, A. (2026). Pricing power in the mortgage market: Evidence from GSE fee waivers. NBER Working Paper 35907.
 - Calonico, S., Cattaneo, M. D., and Titiunik, R. (2014). Robust nonparametric confidence intervals for regression-discontinuity designs. *Econometrica*, 82(6), 2295–2326.
 - Cattaneo, M. D., Jansson, M., and Ma, X. (2020). Simple local polynomial density estimators. *Journal of the American Statistical Association*, 115(531), 1449–1455.
 - Grembi, V., Nannicini, T., and Troiano, U. (2016). Do fiscal rules matter? *American Economic Journal: Applied Economics*, 8(3), 1–30.
