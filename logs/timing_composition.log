@@ -2,6 +2,12 @@
   warnings.warn(
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
   warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
+  self._se = np.sqrt(np.diagonal(self._vcov))
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
+  self._se = np.sqrt(np.diagonal(self._vcov))
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
+  self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 4 singleton fixed effect(s) dropped from the model.
   warnings.warn(
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
@@ -14,6 +20,8 @@
   self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 4 singleton fixed effect(s) dropped from the model.
   warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
+  self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
   self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
@@ -24,18 +32,10 @@
   warnings.warn(
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
   self._se = np.sqrt(np.diagonal(self._vcov))
-/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
-  self._se = np.sqrt(np.diagonal(self._vcov))
-/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
-  self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 2 singleton fixed effect(s) dropped from the model.
   warnings.warn(
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
   warnings.warn(
-/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
-  self._se = np.sqrt(np.diagonal(self._vcov))
-/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
-  self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
   self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 2 singleton fixed effect(s) dropped from the model.
@@ -76,20 +76,28 @@
   self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 1 singleton fixed effect(s) dropped from the model.
   warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 1 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
+  self._se = np.sqrt(np.diagonal(self._vcov))
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
+  self._se = np.sqrt(np.diagonal(self._vcov))
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
+  self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
   self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 1 singleton fixed effect(s) dropped from the model.
   warnings.warn(
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
   self._se = np.sqrt(np.diagonal(self._vcov))
-/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 1 singleton fixed effect(s) dropped from the model.
-  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
+  self._se = np.sqrt(np.diagonal(self._vcov))
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
+  self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
   self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 1 singleton fixed effect(s) dropped from the model.
   warnings.warn(
-/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
-  self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 1 singleton fixed effect(s) dropped from the model.
   warnings.warn(
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
@@ -266,18 +274,6 @@ c120_highcost conventional fuzzy (assumed 5/12-7/12 weights; mechanical rescalin
   warnings.warn(
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
   warnings.warn(
-/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
-  warnings.warn(
-/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
-  self._se = np.sqrt(np.diagonal(self._vcov))
-/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
-  warnings.warn(
-/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
-  warnings.warn(
-/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 5 singleton fixed effect(s) dropped from the model.
-  warnings.warn(
-/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
-  warnings.warn(
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
   self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
@@ -296,12 +292,20 @@ c120_highcost conventional fuzzy (assumed 5/12-7/12 weights; mechanical rescalin
   warnings.warn(
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
   warnings.warn(
-/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
-  self._se = np.sqrt(np.diagonal(self._vcov))
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 5 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
   warnings.warn(
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
   self._se = np.sqrt(np.diagonal(self._vcov))
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
   self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
@@ -332,14 +336,8 @@ c120_highcost conventional fuzzy (assumed 5/12-7/12 weights; mechanical rescalin
   warnings.warn(
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 2 singleton fixed effect(s) dropped from the model.
   warnings.warn(
-/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
-  self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 2 singleton fixed effect(s) dropped from the model.
   warnings.warn(
-/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
-  self._se = np.sqrt(np.diagonal(self._vcov))
-/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
-  self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
   self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 2 singleton fixed effect(s) dropped from the model.
@@ -350,14 +348,8 @@ c120_highcost conventional fuzzy (assumed 5/12-7/12 weights; mechanical rescalin
   warnings.warn(
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 2 singleton fixed effect(s) dropped from the model.
   warnings.warn(
-/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
-  self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 2 singleton fixed effect(s) dropped from the model.
   warnings.warn(
-/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
-  self._se = np.sqrt(np.diagonal(self._vcov))
-/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
-  self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
   self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
@@ -386,8 +378,12 @@ c120_highcost conventional fuzzy (assumed 5/12-7/12 weights; mechanical rescalin
   warnings.warn(
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
   warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
+  self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 3 singleton fixed effect(s) dropped from the model.
   warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
+  self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/models/_result_accessor_mixin.py:85: RuntimeWarning: invalid value encountered in sqrt
   self._se = np.sqrt(np.diagonal(self._vcov))
 /scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 2 singleton fixed effect(s) dropped from the model.

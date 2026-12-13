@@ -1,0 +1,26 @@
+\begin{tabular}{lcc}
+\toprule
+Specification & Total loan costs (\$) & Discount points (\$) \\
+\midrule
+Baseline ($h=0.10$) & $-49^{**}$ & $-72^{***}$ \\
+ & (23) & (20) \\
+Bandwidth $h=0.05$ & $-$30 & $-$45 \\
+ & (35) & (33) \\
+Bandwidth $h=0.15$ & $-50^{**}$ & $-85^{***}$ \\
+ & (20) & (17) \\
+Donut, $|X|<0.01$ dropped & $-73^{**}$ & $-116^{***}$ \\
+ & (30) & (28) \\
+2019 dropped (HomeReady limit change) & $-52^{**}$ & $-70^{***}$ \\
+ & (24) & (21) \\
+rdrobust, area-by-year demeaned (bias-corr.) & $-$46 & $-68^{***}$ \\
+ & (29) & (21) \\
+rdrobust, not demeaned (bias-corr.) & $-$81 & $-$73 \\
+ & (235) & (154) \\
+Placebo: 120\% threshold in non-high-cost areas & $-$15 & -- \\
+ & (27) &  \\
+Enterprise-sold, CLTV $\le 80$ & 15 & -- \\
+ & (50) &  \\
+Enterprise-sold, CLTV $> 80$ & $-91^{**}$ & -- \\
+ & (45) &  \\
+\bottomrule
+\end{tabular}

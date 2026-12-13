@@ -1,7 +1,7 @@
 """
 hmda_gse.py - shared data pipeline and estimators for the project
 "Do Lower Upfront Fees Change Mortgage Pricing? Evidence from the 2022 GSE Fee Waiver
-for First-Time Homebuyers" (STAT 7900 Causal Analysis, Kennesaw State University).
+for First-Time Homebuyers".
 
 Pipeline
   1. ingest_hmda()       HMDA Snapshot LAR CSV -> study population, one parquet per year (DuckDB)

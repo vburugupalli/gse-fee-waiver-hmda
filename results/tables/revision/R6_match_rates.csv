@@ -1,0 +1,71 @@
+specification,sample,activity_year,rows,rows_matched,match_rate,leis,leis_matched,nonbank_share_of_matched_rows
+original,all rows in analysis file,2019,2190064,2190064,1.0,2797,2797,0.6118469597235514
+original,all rows in analysis file,2020,2418536,2418536,1.0,2668,2668,0.6545327421216802
+original,all rows in analysis file,2021,2499026,2499026,1.0,2846,2846,0.6811901916986858
+original,all rows in analysis file,2022,2377934,2377934,1.0,2895,2895,0.6505029155561088
+original,all rows in analysis file,2023,1828519,1828519,1.0,2825,2825,0.6654669708108037
+original,all rows in analysis file,2024,1693895,0,0.0,2562,0,
+original,all rows in analysis file,2025,1764667,0,0.0,2481,0,
+original,c100_nonhighcost: all applications,2019,1770046,1770046,1.0,2710,2710,0.6011323999489279
+original,c100_nonhighcost: all applications,2020,1956966,1956966,1.0,2591,2591,0.6429375880827771
+original,c100_nonhighcost: all applications,2021,2042710,2042710,1.0,2774,2774,0.6674873085264184
+original,c100_nonhighcost: all applications,2022,2003371,2003371,1.0,2839,2839,0.6441642611378522
+original,c100_nonhighcost: all applications,2023,1558528,1558528,1.0,2764,2764,0.6588216573587385
+original,c100_nonhighcost: all applications,2024,1462080,0,0.0,2504,0,
+original,c100_nonhighcost: all applications,2025,1527964,0,0.0,2423,0,
+original,c100_nonhighcost: conventional (pricing outcomes),2019,1000439,1000439,1.0,2693,2693,0.5114874570063742
+original,c100_nonhighcost: conventional (pricing outcomes),2020,1129790,1129790,1.0,2578,2578,0.5563476398268705
+original,c100_nonhighcost: conventional (pricing outcomes),2021,1259801,1259801,1.0,2764,2764,0.60245626094915
+original,c100_nonhighcost: conventional (pricing outcomes),2022,1240914,1240914,1.0,2831,2831,0.5734297461387332
+original,c100_nonhighcost: conventional (pricing outcomes),2023,886376,886376,1.0,2752,2752,0.5793850465265306
+original,c100_nonhighcost: conventional (pricing outcomes),2024,811415,0,0.0,2493,0,
+original,c100_nonhighcost: conventional (pricing outcomes),2025,832787,0,0.0,2415,0,
+original,c120_highcost: all applications,2019,420018,420018,1.0,1387,1387,0.65700041426796
+original,c120_highcost: all applications,2020,461570,461570,1.0,1366,1366,0.7036939142491929
+original,c120_highcost: all applications,2021,456316,456316,1.0,1390,1390,0.7425314913349521
+original,c120_highcost: all applications,2022,374563,374563,1.0,1418,1418,0.6844055606133014
+original,c120_highcost: all applications,2023,269991,269991,1.0,1310,1310,0.7038271646091907
+original,c120_highcost: all applications,2024,231815,0,0.0,1177,0,
+original,c120_highcost: all applications,2025,236703,0,0.0,1161,0,
+original,c120_highcost: conventional (pricing outcomes),2019,288612,288612,1.0,1356,1356,0.5987415630673707
+original,c120_highcost: conventional (pricing outcomes),2020,324028,324028,1.0,1338,1338,0.654319997037293
+original,c120_highcost: conventional (pricing outcomes),2021,344738,344738,1.0,1367,1367,0.7096954788854144
+original,c120_highcost: conventional (pricing outcomes),2022,283054,283054,1.0,1397,1397,0.637751100496725
+original,c120_highcost: conventional (pricing outcomes),2023,193688,193688,1.0,1274,1274,0.6580015282309694
+original,c120_highcost: conventional (pricing outcomes),2024,169267,0,0.0,1134,0,
+original,c120_highcost: conventional (pricing outcomes),2025,171832,0,0.0,1128,0,
+carry-forward 2023,all rows in analysis file,2019,2190064,2190064,1.0,2797,2797,0.6118469597235514
+carry-forward 2023,all rows in analysis file,2020,2418536,2418536,1.0,2668,2668,0.6545327421216802
+carry-forward 2023,all rows in analysis file,2021,2499026,2499026,1.0,2846,2846,0.6811901916986858
+carry-forward 2023,all rows in analysis file,2022,2377934,2377934,1.0,2895,2895,0.6505029155561088
+carry-forward 2023,all rows in analysis file,2023,1828519,1828519,1.0,2825,2825,0.6654669708108037
+carry-forward 2023,all rows in analysis file,2024,1693895,1687072,0.9959720053486196,2562,2513,0.6740263604635723
+carry-forward 2023,all rows in analysis file,2025,1764667,1753574,0.9937138281613471,2481,2394,0.6863411524121594
+carry-forward 2023,c100_nonhighcost: all applications,2019,1770046,1770046,1.0,2710,2710,0.6011323999489279
+carry-forward 2023,c100_nonhighcost: all applications,2020,1956966,1956966,1.0,2591,2591,0.6429375880827771
+carry-forward 2023,c100_nonhighcost: all applications,2021,2042710,2042710,1.0,2774,2774,0.6674873085264184
+carry-forward 2023,c100_nonhighcost: all applications,2022,2003371,2003371,1.0,2839,2839,0.6441642611378522
+carry-forward 2023,c100_nonhighcost: all applications,2023,1558528,1558528,1.0,2764,2764,0.6588216573587385
+carry-forward 2023,c100_nonhighcost: all applications,2024,1462080,1456047,0.9958736868023638,2504,2456,0.6684317195804805
+carry-forward 2023,c100_nonhighcost: all applications,2025,1527964,1518254,0.9936451382362411,2423,2340,0.6829483077271655
+carry-forward 2023,c100_nonhighcost: conventional (pricing outcomes),2019,1000439,1000439,1.0,2693,2693,0.5114874570063742
+carry-forward 2023,c100_nonhighcost: conventional (pricing outcomes),2020,1129790,1129790,1.0,2578,2578,0.5563476398268705
+carry-forward 2023,c100_nonhighcost: conventional (pricing outcomes),2021,1259801,1259801,1.0,2764,2764,0.60245626094915
+carry-forward 2023,c100_nonhighcost: conventional (pricing outcomes),2022,1240914,1240914,1.0,2831,2831,0.5734297461387332
+carry-forward 2023,c100_nonhighcost: conventional (pricing outcomes),2023,886376,886376,1.0,2752,2752,0.5793850465265306
+carry-forward 2023,c100_nonhighcost: conventional (pricing outcomes),2024,811415,808926,0.9969325191178373,2493,2447,0.5910775522112035
+carry-forward 2023,c100_nonhighcost: conventional (pricing outcomes),2025,832787,827634,0.9938123433723149,2415,2332,0.6007377657273626
+carry-forward 2023,c120_highcost: all applications,2019,420018,420018,1.0,1387,1387,0.65700041426796
+carry-forward 2023,c120_highcost: all applications,2020,461570,461570,1.0,1366,1366,0.7036939142491929
+carry-forward 2023,c120_highcost: all applications,2021,456316,456316,1.0,1390,1390,0.7425314913349521
+carry-forward 2023,c120_highcost: all applications,2022,374563,374563,1.0,1418,1418,0.6844055606133014
+carry-forward 2023,c120_highcost: all applications,2023,269991,269991,1.0,1310,1310,0.7038271646091907
+carry-forward 2023,c120_highcost: all applications,2024,231815,231025,0.9965921100877855,1177,1153,0.7092868737149659
+carry-forward 2023,c120_highcost: all applications,2025,236703,235320,0.9941572350160327,1161,1121,0.7082313445520992
+carry-forward 2023,c120_highcost: conventional (pricing outcomes),2019,288612,288612,1.0,1356,1356,0.5987415630673707
+carry-forward 2023,c120_highcost: conventional (pricing outcomes),2020,324028,324028,1.0,1338,1338,0.654319997037293
+carry-forward 2023,c120_highcost: conventional (pricing outcomes),2021,344738,344738,1.0,1367,1367,0.7096954788854144
+carry-forward 2023,c120_highcost: conventional (pricing outcomes),2022,283054,283054,1.0,1397,1397,0.637751100496725
+carry-forward 2023,c120_highcost: conventional (pricing outcomes),2023,193688,193688,1.0,1274,1274,0.6580015282309694
+carry-forward 2023,c120_highcost: conventional (pricing outcomes),2024,169267,168658,0.9964021339067863,1134,1114,0.6640657425085084
+carry-forward 2023,c120_highcost: conventional (pricing outcomes),2025,171832,170743,0.9936624144513245,1128,1089,0.6600270582102926

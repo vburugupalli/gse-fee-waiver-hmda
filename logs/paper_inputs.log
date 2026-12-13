@@ -1,0 +1,8 @@
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 8 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+/scr/users/vburugup/environments/stat7900/lib/python3.13/site-packages/pyfixest/estimation/formula/model_matrix.py:151: UserWarning: 2 singleton fixed effect(s) dropped from the model.
+  warnings.warn(
+[write] R10_binned_costs.csv: 82 rows
+[write] R11_points_bandwidth.csv: 2 rows
+[write] R12_fthb_rate_gap.csv: 1 rows
+[write] R13_enterprise_share.csv: 4 rows
