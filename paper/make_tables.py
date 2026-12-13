@@ -610,13 +610,14 @@ axs[0].set_ylabel("Mean total loan costs (\\$)")
 fig.tight_layout(); fig.savefig(f"{OUT}/figures/fig_binned_costs.pdf"); plt.close(fig)
 
 t2 = rd("T2_yearly_jumps.csv")
-fig, axs = plt.subplots(1, 2, figsize=(7.0, 2.6))
-yearly(axs[0], t2[(t2["sample"] == C100) & (t2.outcome == "total_loan_costs")], "Jump in total loan costs (\\$)")
-axs[0].set_title("(a) HMDA: total loan costs, 100% cutoff", fontsize=9)
 yb = rd("T12b_pudb_fthb_yearly.csv")
-yearly(axs[1], yb[(yb.cutoff == C100) & (yb.outcome == "rate")], "First-time minus repeat (bp)", 100)
-axs[1].set_title("(b) PUDB: interest rate, first-time minus repeat", fontsize=9)
-fig.tight_layout(); fig.savefig(f"{OUT}/figures/fig_yearly.pdf"); plt.close(fig)
+for part, d, ylab, scale in [   # one file per panel, as the journal asks
+        ("a", t2[(t2["sample"] == C100) & (t2.outcome == "total_loan_costs")], "Jump in total loan costs (\\$)", 1.0),
+        ("b", yb[(yb.cutoff == C100) & (yb.outcome == "rate")], "First-time minus repeat (bp)", 100)]:
+    fig, ax = plt.subplots(figsize=(3.5, 2.6))
+    yearly(ax, d, ylab, scale)
+    ax.set_title(f"({part})", fontsize=9)
+    fig.tight_layout(); fig.savefig(f"{OUT}/figures/fig_yearly_{part}.pdf"); plt.close(fig)
 
 fig, ax = plt.subplots(figsize=(6.0, 2.6))
 d = t10.sort_values("cutoff")
