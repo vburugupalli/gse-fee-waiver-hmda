@@ -113,7 +113,7 @@ All estimates use bandwidth h = 0.10; τ is the post-minus-pre change in the jum
 | Discount points ($) | **−71.6 (20.4)** | −53.3 (49.4) |
 | Interest rate (pp) | −0.011 (0.005) | −0.016 (0.009) |
 | Rate spread (pp) | −0.013 (0.005) | −0.017 (0.007) |
-| Effective rate (pp) | −0.019 (0.005) | −0.027 (0.010) |
+| Effective rate (pp) | −0.018 (0.005) | −0.027 (0.010) |
 | Share sold to Fannie Mae / Freddie Mac | +0.005 (0.004) | **+0.022 (0.009)** |
 | Share conventional (all applications) | +0.002 (0.003) | +0.004 (0.006) |
 | Approval rate (all applications) | +0.001 (0.001) | +0.003 (0.003) |
@@ -128,13 +128,13 @@ At the 100% cutoff the pre-policy jump in costs is essentially zero ($2, SE 17),
 
 ### 6.2 Correcting for the timing of AMI updates
 
-Because the AMI changes every June and HMDA reports only the year, 15–49% of applications within 0.10 of the 100% cutoff (depending on the year) are eligible under one year's AMI and not under the other (table T17b). Misclassified eligibility biases the estimates toward zero. Keeping only applications whose eligibility is the same under both AMI values (table T17):
+Because the AMI changes every June and HMDA reports only the year, 14–49% of applications within 0.10 of the 100% cutoff (depending on the year) are eligible under one year's AMI and not under the other (table T17b). Misclassified eligibility biases the estimates toward zero. Keeping only applications whose eligibility is the same under both AMI values (table T17):
 
 | Outcome, 100% cutoff | Baseline | Unambiguous eligibility | Unambiguous, symmetric donut |
 |---|---|---|---|
 | Total loan costs ($) | −49 (23) | **−102 (34)** | −80 (45) |
 | Discount points ($) | −72 (20) | **−111 (31)** | −127 (46) |
-| Effective rate (pp) | −0.019 (0.005) | **−0.043 (0.008)** | −0.042 (0.011) |
+| Effective rate (pp) | −0.018 (0.005) | **−0.043 (0.008)** | −0.042 (0.011) |
 
 Dropping ambiguous applications removes observations just below the cutoff, so as a check we also drop a band of the same width just above it (symmetric donut); the conclusions hold. Only Enterprise-acquired loans to first-time buyers can receive the waiver, so the effective-rate estimate is scaled by both shares (tables T13 and R13). The Enterprise share is 0.567 in HMDA, which is likely too low because HMDA records only the first purchaser, and 0.836 as PUDB acquisitions per HMDA origination, a ratio of two files that cannot be matched. The manuscript reports both (Table 5).
 
@@ -155,7 +155,7 @@ One caution: after the policy, the first-time-buyer share of GSE purchases rises
 
 ### 6.4 Sorting and composition
 
-If borrowers or lenders had shifted reported income to fall below the threshold, applications would bunch just below it after the policy. They do not: the post-minus-pre change in log application counts at the cutoff is +0.020 (SE 0.030) at 100% and +0.052 (SE 0.071) at 120% (tables T4 and T18). Applications are about 4–8% more numerous just below the cutoff in every year, before and after the policy, which reflects income heaping at round numbers rather than a response to the waiver. GSE-sold loans, by contrast, rise relative to applications on the eligible side at the wider bandwidth (+0.025, SE 0.012 at 100%; +0.040, SE 0.020 at 120%; h = 0.20), consistent with the higher GSE share.
+If borrowers or lenders had shifted reported income to fall below the threshold, applications would bunch just below it after the policy. They do not: the post-minus-pre change in log application counts at the cutoff is +0.020 (SE 0.030) at 100% and +0.052 (SE 0.071) at 120% (tables T4 and T18). Applications are about 1–8% more numerous just below the cutoff in every year, before and after the policy. Because this excess predates the waiver, it is differenced out; possible sources include programs with limits at 100% of AMI and the rounding of HMDA income to $1,000. GSE-sold loans, by contrast, rise relative to applications on the eligible side at the wider bandwidth (+0.025, SE 0.012 at 100%; +0.040, SE 0.020 at 120%; h = 0.20), consistent with the higher GSE share.
 
 ![Year-by-year jump in log counts at the 100% AMI cutoff](results/figures/F10_density_yearly_c100.png)
 
